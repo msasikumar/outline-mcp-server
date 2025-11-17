@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  outline-mcp:
+    build: .
+    container_name: outline-mcp-server
+    environment:
+      - OUTLINE_URL=https://outline.sashi.online
+      - OUTLINE_API_KEY=${OUTLINE_API_KEY}
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
